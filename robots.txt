@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://airea2026.github.io/cross-border-reference/sitemap.xml
