@@ -3,6 +3,7 @@
 
 ## Pages
 - [Cross-Border Master Data Preflight Reference](https://airea2026.github.io/cross-border-reference/)
+- [Rejected invoice, customs, KYB or import? Map the symptom to the offline check](https://airea2026.github.io/cross-border-reference/failures.html)
 - [Ambiguous date formats and ISO 8601](https://airea2026.github.io/cross-border-reference/date.html)
 - [Entity identifier checksum vs overseas tax IDs](https://airea2026.github.io/cross-border-reference/identifier.html)
 - [China Unified Social Credit Code (GB 32100-2015 mod-31)](https://airea2026.github.io/cross-border-reference/uscc.html)
