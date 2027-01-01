@@ -1,0 +1,17 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "identifier": "https://airea2026.github.io",
+    "displayName": "Cross-Border Master Data Preflight Reference",
+    "documentationUrl": "https://airea2026.github.io/cross-border-reference/"
+  },
+  "entries": [
+    {
+      "url": "https://airea2026.github.io/cross-border-reference/server-card.json",
+      "type": "application/mcp-server-card+json",
+      "identifier": "urn:air:airea2026.github.io:mcp:cross-border-rulebook-free",
+      "displayName": "Cross-Border Master Data Preflight (Free Check)",
+      "description": "Offline LEI, USCC, EORI, IBAN, BIC, EIN, ABN, GSTIN & CNPJ check-digit validator via MCP stdio."
+    }
+  ]
+}
