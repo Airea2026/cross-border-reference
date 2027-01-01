@@ -37,7 +37,7 @@ code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
 <body><div class="wrap">
 <header class="site">
   <a href="https://airea2026.github.io/cross-border-reference/index.html">Cross-Border Master Data Preflight Reference</a>
-  <nav><a href="https://aiera.pocketsflow.com/cross-border-format-quick-check?utm_source=reference&amp;utm_medium=referral&amp;utm_campaign=cross-border-rulebook-2026-12">Quick check</a><a href="https://github.com/Airea2026/cross-border-rulebook-free">GitHub</a></nav>
+  <nav><a href="https://airea2026.github.io/cross-border-reference/failures.html">Failure scenarios</a><a href="https://aiera.pocketsflow.com/cross-border-format-quick-check?utm_source=reference&amp;utm_medium=referral&amp;utm_campaign=cross-border-rulebook-2026-12">Quick check</a><a href="https://github.com/Airea2026/cross-border-rulebook-free">GitHub</a></nav>
 </header>
 <p class="kicker">Offline format reference</p>
 <h1>Cross-Border Master Data Preflight Reference</h1>
@@ -51,6 +51,13 @@ code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
 <li><code>CHECK_DIGIT</code> — check character does not match the value body</li>
 <li><code>UNSUPPORTED</code> — country or module not covered by the free tables</li>
 <li><code>EMPTY</code> — no value supplied</li></ul>
+</section>
+<section>
+<h2>By failure scenario</h2>
+<ul><li><a href="https://airea2026.github.io/cross-border-reference/failures.html#scenario-1-e-invoicing-or-tax-invoice-submission-rejected-f">E-invoicing or tax-invoice submission rejected for an invalid LEI, GSTIN, CNPJ, ABN, USCC or Swiss UID</a></li>
+<li><a href="https://airea2026.github.io/cross-border-reference/failures.html#scenario-2-customs-declaration-or-shipment-held-by-an-eori-">Customs declaration or shipment held by an EORI, USCC or date-format error</a></li>
+<li><a href="https://airea2026.github.io/cross-border-reference/failures.html#scenario-3-bank-or-platform-kyb-onboarding-blocked-by-lei-i">Bank or platform KYB onboarding blocked by LEI, IBAN, BIC, USCC or EIN format/check-digit mismatch</a></li>
+<li><a href="https://airea2026.github.io/cross-border-reference/failures.html#scenario-4-supplier-master-data-import-fails-on-identifier-">Supplier master-data import fails on identifier structure or check digits</a></li></ul>
 </section>
 <section>
 <h2>Free modules</h2>
@@ -98,6 +105,7 @@ npx -y github:Airea2026/cross-border-rulebook-free check iban 'DE89 3704 0044 05
 <li><a href="https://dev.to/ai-era/i-split-13-offline-format-checks-into-2-failure-modes-8-catch-typos-0-prove-the-company-exists-1ahd">I split 13 offline format checks into 2 failure modes: 8 catch typos, 0 prove the company exists</a></li>
 <li><a href="https://dev.to/ai-era/i-ran-11-official-cross-border-identifier-examples-offline-then-changed-one-character-9-were-2p4m">I ran 11 official cross-border identifier examples offline, then changed one character: 9 were caught, 2 passed</a></li>
 <li><a href="https://dev.to/ai-era/i-wrapped-12-valid-cross-border-values-in-spreadsheet-quotes-12-failed-in-3-different-ways-i6b">I wrapped 12 valid cross-border values in spreadsheet quotes: 12 failed, in 3 different ways</a></li>
+<li><a href="https://dev.to/ai-era/i-pasted-12-official-cross-border-ids-4-ways-full-width-and-zero-width-text-failed-2424-bom-and-d1n">I pasted 12 official cross-border IDs 4 ways: full-width and zero-width text failed 24/24, BOM and NBSP failed 0/24</a></li>
 </ul>
 </section>
 <footer>
