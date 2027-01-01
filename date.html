@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ambiguous date formats and ISO 8601 — Cross-Border Master Data Preflight Reference</title>
+<meta name="description" content="03/04/2026 means 3 April in one system and 4 March in another; silent parsing corrupts records.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://airea2026.github.io/cross-border-reference/date.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Ambiguous date formats and ISO 8601 — Cross-Border Master Data Preflight Reference">
+<meta property="og:description" content="03/04/2026 means 3 April in one system and 4 March in another; silent parsing corrupts records.">
+<meta property="og:url" content="https://airea2026.github.io/cross-border-reference/date.html">
+<meta property="og:site_name" content="Cross-Border Master Data Preflight Reference">
+<style>
+:root{--ink:#16202a;--txt:#16202a;--bg:#ffffff;--btn:#0f5c8c;--btnT:#ffffff;--bd:#d9e2ec}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:28px 20px 64px}
+header.site{display:flex;justify-content:space-between;gap:16px;align-items:baseline;border-bottom:1px solid var(--bd);padding-bottom:12px;margin-bottom:24px}
+header.site a{color:var(--ink);font-weight:600;text-decoration:none}header.site nav a{margin-left:14px;font-weight:400;font-size:14px}
+h1{font-size:30px;line-height:1.25;color:var(--ink);margin:8px 0 16px}
+h2{font-size:20px;color:var(--ink);margin:32px 0 10px;padding-bottom:4px;border-bottom:1px solid var(--bd)}
+a{color:var(--btn)}p{margin:8px 0}
+.kicker{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--btn);font-weight:600;margin:0}
+.lead{font-size:17px}
+table{border-collapse:collapse;width:100%;margin:10px 0;font-size:15px}
+th,td{border:1px solid var(--bd);padding:8px 10px;text-align:left;vertical-align:top}th{background:var(--btnT);color:var(--ink)}
+pre{background:var(--btnT);border:1px solid var(--bd);border-radius:6px;padding:12px 14px;overflow:auto;font-size:13.5px;line-height:1.5}
+code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
+.cta{margin:26px 0 8px;padding:18px 20px;border:1px solid var(--bd);border-radius:8px;background:var(--btnT)}
+.cta h2{border:0;margin:0 0 6px;padding:0;font-size:18px}
+.cta .btn{display:inline-block;margin:8px 10px 0 0;padding:10px 16px;background:var(--btn);color:var(--btnT);border-radius:6px;text-decoration:none;font-weight:600}
+.muted{font-size:14px;opacity:.85}footer{border-top:1px solid var(--bd);margin-top:40px;padding-top:14px;font-size:13px;opacity:.9}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","headline":"Ambiguous date formats and ISO 8601","description":"03/04/2026 means 3 April in one system and 4 March in another; silent parsing corrupts records.","url":"https://airea2026.github.io/cross-border-reference/date.html","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Cross-Border Master Data Preflight Reference","url":"https://airea2026.github.io/cross-border-reference/"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What does the offline check return for Ambiguous date formats and ISO 8601?","acceptedAnswer":{"@type":"Answer","text":"Passes the free offline format check. Fails the free offline format check. The free tier reports only the failure class; the corrected value, the rule and its official source are in the full rulebook."}}]}]}</script>
+</head>
+<body><div class="wrap">
+<header class="site">
+  <a href="https://airea2026.github.io/cross-border-reference/index.html">Cross-Border Master Data Preflight Reference</a>
+  <nav><a href="https://aiera.pocketsflow.com/cross-border-format-quick-check?utm_source=reference&amp;utm_medium=referral&amp;utm_campaign=cross-border-rulebook-2026-12">Quick check</a><a href="https://github.com/Airea2026/cross-border-rulebook-free">GitHub</a></nav>
+</header>
+<p class="kicker"><a href="https://airea2026.github.io/cross-border-reference/index.html">← Cross-Border Master Data Preflight Reference</a></p>
+<h1>Ambiguous date formats and ISO 8601</h1>
+<p class="lead">03/04/2026 means 3 April in one system and 4 March in another; silent parsing corrupts records.</p>
+
+<section>
+<h2>What the free offline check returns</h2>
+<p>Fails the free offline format check. The free tier reports only the failure class; the corrected value, the rule and its official source are in the full rulebook.</p>
+<ul><li><code>LENGTH</code> — wrong length for this identifier type</li>
+<li><code>STRUCTURE</code> — invalid character or segment structure</li>
+<li><code>PREFIX</code> — missing or unsupported country code or prefix</li>
+<li><code>CHECK_DIGIT</code> — check character does not match the value body</li>
+<li><code>UNSUPPORTED</code> — country or module not covered by the free tables</li>
+<li><code>EMPTY</code> — no value supplied</li></ul>
+</section>
+<section>
+<h2>Where it shows up</h2>
+<ul>
+<li>Customs declaration or shipment held by an EORI, USCC or date-format error</li>
+</ul>
+</section>
+
+<section>
+<h2>Official reference</h2>
+<ul>
+<li><a href="https://iso.org/standard/70907.html" rel="nofollow noopener">ISO 8601-1:2019 (ISO/TC 154)</a></li>
+</ul>
+</section>
+
+<section>
+<h2>Run it offline</h2>
+<pre><code># npm
+npx -y @aires2026/cross-border-rulebook-free
+
+# direct from the GitHub source (no registry needed)
+npx -y github:Airea2026/cross-border-rulebook-free
+
+# one-off CLI check (free: OK or REVIEW with failure class)
+npx -y github:Airea2026/cross-border-rulebook-free check iban 'DE89 3704 0044 0532 0130 00'</code></pre>
+</section>
+<div class="cta">
+<h2>Get the corrected value, rule and official source</h2>
+<p>The free check reports only OK or REVIEW with a failure class. The Cross-Border Rulebook contains the full rule text, official sources and corrected canonical forms for all 24 modules, plus the CSV and JSON datasets.</p>
+<a class="btn" href="https://aiera.pocketsflow.com/cross-border-format-quick-check?utm_source=reference&amp;utm_medium=referral&amp;utm_campaign=cross-border-rulebook-2026-12">Open the free browser quick check (13 modules, 49 local checks)</a>
+<a class="btn" href="https://aiera.pocketsflow.com/cross-border-data-format-kit?utm_source=reference&amp;utm_medium=referral&amp;utm_campaign=cross-border-rulebook-2026-12">Cross-Border Rulebook — 24 modules, rules, official sources and datasets</a>
+</div>
+<footer>
+  <p>Free offline check: 13 modules · <a href="https://github.com/Airea2026/cross-border-rulebook-free">source</a> · <a href="https://www.npmjs.com/package/@aires2026/cross-border-rulebook-free">npm</a> · <a href="https://airea2026.github.io/cross-border-reference/llms.txt">llms.txt</a> · <a href="https://airea2026.github.io/cross-border-reference/sitemap.xml">sitemap</a></p>
+</footer>
+</div></body></html>
