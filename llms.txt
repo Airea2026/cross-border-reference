@@ -19,8 +19,8 @@
 - [Swiss UID and VAT number (CHE + mod-11 check digit)](https://airea2026.github.io/cross-border-reference/swiss-uid.html)
 
 ## Product
-- [Free browser quick check](https://aiera.pocketsflow.com/cross-border-format-quick-check?utm_source=reference&utm_medium=referral&utm_campaign=cross-border-rulebook-2026-12)
-- [Cross-Border Rulebook](https://aiera.pocketsflow.com/cross-border-data-format-kit?utm_source=reference&utm_medium=referral&utm_campaign=cross-border-rulebook-2026-12)
+- [Free browser quick check](https://cid.aieras.cc/cross-border-format-quick-check?utm_source=reference&utm_medium=referral&utm_campaign=cross-border-rulebook-2026-12)
+- [Cross-Border Rulebook](https://cid.aieras.cc/cross-border-data-format-kit?utm_source=reference&utm_medium=referral&utm_campaign=cross-border-rulebook-2026-12)
 - [Source repository](https://github.com/Airea2026/cross-border-rulebook-free)
 - [npm package](https://www.npmjs.com/package/@aires2026/cross-border-rulebook-free)
 - [Defect reports and standard changes](https://github.com/Airea2026/cross-border-rulebook-free/issues)
