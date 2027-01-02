@@ -32,12 +32,12 @@ code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
 .cta .btn{display:inline-block;margin:8px 10px 0 0;padding:10px 16px;background:var(--btn);color:var(--btnT);border-radius:6px;text-decoration:none;font-weight:600}
 .muted{font-size:14px;opacity:.85}footer{border-top:1px solid var(--bd);margin-top:40px;padding-top:14px;font-size:13px;opacity:.9}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","headline":"LEI (ISO 17442) structure and MOD 97-10 check digits","description":"A lowercase letter, a non-alphanumeric character, an LEI pasted into the BIC/USCC field, or a single mistyped/transposed character breaks the MOD 97-10 remainder and causes regulat","url":"https://airea2026.github.io/cross-border-reference/lei.html","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Cross-Border Master Data Preflight Reference","url":"https://airea2026.github.io/cross-border-reference/"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What does the offline check return for LEI (ISO 17442) structure and MOD 97-10 check digits?","acceptedAnswer":{"@type":"Answer","text":"Passes the free offline format check. Fails the free offline format check. The free tier reports only the failure class; the corrected value, the rule and its official source are in the full rulebook."}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","headline":"LEI (ISO 17442) structure and MOD 97-10 check digits","description":"A lowercase letter, a non-alphanumeric character, an LEI pasted into the BIC/USCC field, or a single mistyped/transposed character breaks the MOD 97-10 remainder and causes regulat","url":"https://airea2026.github.io/cross-border-reference/lei.html","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Cross-Border Master Data Preflight Reference","url":"https://airea2026.github.io/cross-border-reference/"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What does the offline check return for LEI (ISO 17442) structure and MOD 97-10 check digits?","acceptedAnswer":{"@type":"Answer","text":"Passes the free offline format check. Fails the free offline format check. The free tier reports only the failure class; the reference lists the failure-class definitions, official canonical examples and free-module source entries, while expected check characters for CHECK_DIGIT failures, rule text and the full toolset are in the full rulebook."}}]}]}</script>
 </head>
 <body><div class="wrap">
 <header class="site">
   <a href="https://airea2026.github.io/cross-border-reference/index.html">Cross-Border Master Data Preflight Reference</a>
-  <nav><a href="https://airea2026.github.io/cross-border-reference/failures.html">Failure scenarios</a><a href="https://aiera.pocketsflow.com/cross-border-format-quick-check?utm_source=reference&amp;utm_medium=referral&amp;utm_campaign=cross-border-rulebook-2026-12">Quick check</a><a href="https://github.com/Airea2026/cross-border-rulebook-free">GitHub</a></nav>
+  <nav><a href="https://airea2026.github.io/cross-border-reference/failures.html">Failure scenarios</a><a href="https://airea2026.github.io/cross-border-reference/changelog.html">Changelog</a><a href="https://aiera.pocketsflow.com/cross-border-format-quick-check?utm_source=reference&amp;utm_medium=referral&amp;utm_campaign=cross-border-rulebook-2026-12">Quick check</a><a href="https://github.com/Airea2026/cross-border-rulebook-free">GitHub</a></nav>
 </header>
 <p class="kicker"><a href="https://airea2026.github.io/cross-border-reference/index.html">← Cross-Border Master Data Preflight Reference</a></p>
 <h1>LEI (ISO 17442) structure and MOD 97-10 check digits</h1>
@@ -52,7 +52,7 @@ code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
 
 <section>
 <h2>What the free offline check returns</h2>
-<p>Fails the free offline format check. The free tier reports only the failure class; the corrected value, the rule and its official source are in the full rulebook.</p>
+<p>Fails the free offline format check. The free tier reports only the failure class; the reference lists the failure-class definitions, official canonical examples and free-module source entries, while expected check characters for CHECK_DIGIT failures, rule text and the full toolset are in the full rulebook.</p>
 <ul><li><code>LENGTH</code> — wrong length for this identifier type</li>
 <li><code>STRUCTURE</code> — invalid character or segment structure</li>
 <li><code>PREFIX</code> — missing or unsupported country code or prefix</li>
@@ -90,12 +90,12 @@ npx -y github:Airea2026/cross-border-rulebook-free
 npx -y github:Airea2026/cross-border-rulebook-free check iban 'DE89 3704 0044 0532 0130 00'</code></pre>
 </section>
 <div class="cta">
-<h2>Get the corrected value, rule and official source</h2>
-<p>The free check reports only OK or REVIEW with a failure class. The Cross-Border Rulebook contains the full rule text, official sources and corrected canonical forms for all 24 modules, plus the CSV and JSON datasets.</p>
+<h2>Get the expected check character or official canonical example</h2>
+<p>The free check reports only OK or REVIEW with a failure class. For CHECK_DIGIT failures it returns the expected check character and canonical form for the submitted value; for LENGTH, STRUCTURE and PREFIX failures it returns the exact failure class, the official canonical example and the official source — it never guesses an intended value. The Cross-Border Rulebook also contains the full rule text, official sources and datasets for all 24 modules.</p>
 <a class="btn" href="https://aiera.pocketsflow.com/cross-border-format-quick-check?utm_source=reference&amp;utm_medium=referral&amp;utm_campaign=cross-border-rulebook-2026-12">Open the free browser quick check (13 modules, 49 local checks)</a>
 <a class="btn" href="https://aiera.pocketsflow.com/cross-border-data-format-kit?utm_source=reference&amp;utm_medium=referral&amp;utm_campaign=cross-border-rulebook-2026-12">Cross-Border Rulebook — 24 modules, rules, official sources and datasets</a>
 </div>
 <footer>
-  <p>Free offline check: 13 modules · <a href="https://github.com/Airea2026/cross-border-rulebook-free">source</a> · <a href="https://www.npmjs.com/package/@aires2026/cross-border-rulebook-free">npm</a> · <a href="https://airea2026.github.io/cross-border-reference/llms.txt">llms.txt</a> · <a href="https://airea2026.github.io/cross-border-reference/sitemap.xml">sitemap</a></p>
+  <p>Free offline check: 13 modules · <a href="https://github.com/Airea2026/cross-border-rulebook-free">source</a> · <a href="https://www.npmjs.com/package/@aires2026/cross-border-rulebook-free">npm</a> · <a href="https://airea2026.github.io/cross-border-reference/llms.txt">llms.txt</a> · <a href="https://airea2026.github.io/cross-border-reference/sitemap.xml">sitemap</a> · <a href="https://github.com/Airea2026/cross-border-rulebook-free/issues">report a defect</a></p>
 </footer>
 </div></body></html>
